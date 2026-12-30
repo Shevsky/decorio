@@ -1,3 +1,10 @@
+# [1.4.0](https://github.com/Shevsky/decorio/compare/v1.3.1...v1.4.0) (2026-12-30)
+
+
+### Features
+
+* reexport decorate function ([3aa822b](https://github.com/Shevsky/decorio/commit/3aa822b471ecddfa32313783ed5a522a739ff4c6))
+
 ## [1.3.1](https://github.com/Shevsky/decorio/compare/v1.3.0...v1.3.1) (2025-11-28)
 
 
