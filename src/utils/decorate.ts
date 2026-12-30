@@ -1,3 +1,4 @@
+//
 export function decorate<A extends Array<unknown>, R>(
   value: unknown,
   context: ClassMethodDecoratorContext<object, (...args: A) => R> | ClassFieldDecoratorContext<object, (...args: A) => R>,
