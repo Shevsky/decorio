@@ -1,3 +1,10 @@
+## [1.4.1](https://github.com/Shevsky/decorio/compare/v1.4.0...v1.4.1) (2026-12-30)
+
+
+### Bug Fixes
+
+* release trigger ([8548aa7](https://github.com/Shevsky/decorio/commit/8548aa7d4fb98140187d7cf47f98158f22a15b11))
+
 # [1.4.0](https://github.com/Shevsky/decorio/compare/v1.3.1...v1.4.0) (2026-12-30)
 
 
