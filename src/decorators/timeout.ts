@@ -1,4 +1,4 @@
-import { decorate } from '~/internal';
+import { decorate } from '~/utils';
 
 class TimeoutExceededError extends Error {
   constructor(timeoutMs: number) {

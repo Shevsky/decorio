@@ -1,4 +1,5 @@
-import { decorate, emplace, resolvers } from '~/internal';
+import { emplace, resolvers } from '~/internal';
+import { decorate } from '~/utils';
 
 /** @internal */
 type State = {
